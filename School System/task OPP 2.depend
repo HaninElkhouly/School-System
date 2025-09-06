@@ -1,0 +1,32 @@
+# depslib dependency file v1.0
+1757140383 source:c:\users\asus\desktop\oop\task opp 2\main.cpp
+	<iostream>
+	<person.h>
+	<student.h>
+	<Teacher.h>
+	<Staff.h>
+	<School.h>
+
+1757140025 c:\users\asus\desktop\oop\task opp 2\include\person.h
+	<iostream>
+
+1757140025 c:\users\asus\desktop\oop\task opp 2\include\student.h
+	<iostream>
+
+1757140025 c:\users\asus\desktop\oop\task opp 2\include\teacher.h
+	<iostream>
+
+1757140025 c:\users\asus\desktop\oop\task opp 2\include\staff.h
+	<iostream>
+
+1757140474 c:\users\asus\desktop\oop\task opp 2\include\school.h
+	<Student.h>
+	<Course.h>
+	<Classroom.h>
+	<Staff.h>
+	<Teacher.h>
+
+1757135768 c:\users\asus\desktop\oop\task opp 2\include\course.h
+
+1757136139 c:\users\asus\desktop\oop\task opp 2\include\classroom.h
+
